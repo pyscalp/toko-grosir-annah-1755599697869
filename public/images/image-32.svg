@@ -1,0 +1,26 @@
+<!-- public/images/hero-banner.svg -->
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="600" fill="transparent"/>
+<path d="M100 150C100 122.386 122.386 100 150 100H650C677.614 100 700 122.386 700 150V450C700 477.614 677.614 500 650 500H150C122.386 500 100 477.614 100 450V150Z" fill="url(#paint0_linear_1_2)" stroke="#6366F1" stroke-width="4"/>
+<path d="M200 200H600V400H200V200Z" fill="#E0E7FF" stroke="#A5B4FC" stroke-width="2"/>
+<path d="M250 250H350V350H250V250Z" fill="#C7D2FE" stroke="#818CF8" stroke-width="2"/>
+<path d="M450 250H550V350H450V250Z" fill="#C7D2FE" stroke="#818CF8" stroke-width="2"/>
+<circle cx="300" cy="225" r="15" fill="#8B5CF6"/>
+<circle cx="500" cy="225" r="15" fill="#8B5CF6"/>
+<rect x="260" y="360" width="80" height="20" rx="5" fill="#8B5CF6"/>
+<rect x="460" y="360" width="80" height="20" rx="5" fill="#8B5CF6"/>
+<path d="M300 400L300 450" stroke="#6366F1" stroke-width="4" stroke-linecap="round"/>
+<path d="M500 400L500 450" stroke="#6366F1" stroke-width="4" stroke-linecap="round"/>
+<path d="M300 450L350 450" stroke="#6366F1" stroke-width="4" stroke-linecap="round"/>
+<path d="M500 450L550 450" stroke="#6366F1" stroke-width="4" stroke-linecap="round"/>
+<path d="M350 450L350 470" stroke="#6366F1" stroke-width="4" stroke-linecap="round"/>
+<path d="M550 450L550 470" stroke="#6366F1" stroke-width="4" stroke-linecap="round"/>
+<circle cx="350" cy="470" r="15" fill="#6366F1"/>
+<circle cx="550" cy="470" r="15" fill="#6366F1"/>
+<defs>
+<linearGradient id="paint0_linear_1_2" x1="400" y1="100" x2="400" y2="500" gradientUnits="userSpaceOnUse">
+<stop stop-color="#6366F1"/>
+<stop offset="1" stop-color="#4F46E5"/>
+</linearGradient>
+</defs>
+</svg>

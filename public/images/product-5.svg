@@ -1,0 +1,9 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="200" height="200" fill="transparent"/>
+<rect x="50" y="50" width="100" height="100" rx="10" fill="#E0E7FF" stroke="#A5B4FC" stroke-width="2"/>
+<rect x="70" y="70" width="60" height="60" rx="5" fill="#6366F1"/>
+<path d="M80 80H120V90H80V80Z" fill="#FFFFFF"/>
+<path d="M80 100H120V110H80V100Z" fill="#FFFFFF"/>
+<path d="M80 120H120V130H80V120Z" fill="#FFFFFF"/>
+<text x="100" y="105" font-family="Arial" font-size="24" fill="#FFFFFF" text-anchor="middle" alignment-baseline="middle">📝</text>
+</svg>

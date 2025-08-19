@@ -1,0 +1,19 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="600" fill="transparent"/>
+<rect x="100" y="100" width="600" height="400" rx="20" fill="#E0E7FF" stroke="#A5B4FC" stroke-width="4"/>
+<path d="M100 150H700" stroke="#6366F1" stroke-width="4"/>
+<circle cx="150" cy="125" r="15" fill="#8B5CF6"/>
+<circle cx="190" cy="125" r="15" fill="#8B5CF6"/>
+<circle cx="230" cy="125" r="15" fill="#8B5CF6"/>
+<rect x="150" y="200" width="500" height="50" rx="10" fill="#C7D2FE" stroke="#818CF8" stroke-width="2"/>
+<rect x="150" y="280" width="500" height="50" rx="10" fill="#C7D2FE" stroke="#818CF8" stroke-width="2"/>
+<rect x="150" y="360" width="500" height="100" rx="10" fill="#C7D2FE" stroke="#818CF8" stroke-width="2"/>
+<path d="M400 480L400 430" stroke="#6366F1" stroke-width="5" stroke-linecap="round"/>
+<path d="M400 480L380 460" stroke="#6366F1" stroke-width="5" stroke-linecap="round"/>
+<path d="M400 480L420 460" stroke="#6366F1" stroke-width="5" stroke-linecap="round"/>
+<path d="M400 480L400 500" stroke="#6366F1" stroke-width="5" stroke-linecap="round"/>
+<circle cx="400" cy="500" r="20" fill="#8B5CF6"/>
+<text x="400" y="230" font-family="Arial" font-size="24" fill="#6366F1" text-anchor="middle" alignment-baseline="middle">Nama Anda</text>
+<text x="400" y="310" font-family="Arial" font-size="24" fill="#6366F1" text-anchor="middle" alignment-baseline="middle">Email Anda</text>
+<text x="400" y="410" font-family="Arial" font-size="24" fill="#6366F1" text-anchor="middle" alignment-baseline="middle">Pesan Anda</text>
+</svg>

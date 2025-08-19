@@ -1,0 +1,24 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="600" fill="transparent"/>
+<rect x="100" y="150" width="200" height="150" rx="10" fill="#E0E7FF" stroke="#A5B4FC" stroke-width="3"/>
+<rect x="300" y="200" width="200" height="150" rx="10" fill="#C7D2FE" stroke="#818CF8" stroke-width="3"/>
+<rect x="500" y="250" width="200" height="150" rx="10" fill="#A5B4FC" stroke="#6366F1" stroke-width="3"/>
+<path d="M150 100L150 150" stroke="#6366F1" stroke-width="3" stroke-linecap="round"/>
+<path d="M250 100L250 150" stroke="#6366F1" stroke-width="3" stroke-linecap="round"/>
+<path d="M350 150L350 200" stroke="#6366F1" stroke-width="3" stroke-linecap="round"/>
+<path d="M450 150L450 200" stroke="#6366F1" stroke-width="3" stroke-linecap="round"/>
+<path d="M550 200L550 250" stroke="#6366F1" stroke-width="3" stroke-linecap="round"/>
+<path d="M650 200L650 250" stroke="#6366F1" stroke-width="3" stroke-linecap="round"/>
+<circle cx="150" cy="100" r="20" fill="#8B5CF6"/>
+<circle cx="250" cy="100" r="20" fill="#8B5CF6"/>
+<circle cx="350" cy="150" r="20" fill="#8B5CF6"/>
+<circle cx="450" cy="150" r="20" fill="#8B5CF6"/>
+<circle cx="550" cy="200" r="20" fill="#8B5CF6"/>
+<circle cx="650" cy="200" r="20" fill="#8B5CF6"/>
+<path d="M100 300H700" stroke="#6366F1" stroke-width="5" stroke-linecap="round"/>
+<path d="M100 350H700" stroke="#6366F1" stroke-width="5" stroke-linecap="round"/>
+<path d="M100 400H700" stroke="#6366F1" stroke-width="5" stroke-linecap="round"/>
+<path d="M100 450H700" stroke="#6366F1" stroke-width="5" stroke-linecap="round"/>
+<path d="M100 500H700" stroke="#6366F1" stroke-width="5" stroke-linecap="round"/>
+<text x="400" y="475" font-family="Arial" font-size="60" fill="#6366F1" text-anchor="middle" alignment-baseline="middle">GROSIR</text>
+</svg>
